@@ -1,9 +1,12 @@
 {
   "name": "ashby-attest",
-  "description": "Structured human review of AI outputs by Ashby.",
   "owner": {
     "name": "Ashby",
     "email": "contact@ashby.systems"
+  },
+  "metadata": {
+    "description": "Structured human review of AI outputs by Ashby.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -14,10 +17,10 @@
         "name": "Ashby",
         "email": "contact@ashby.systems"
       },
-      "source": ".",
+      "source": "./",
       "category": "productivity",
       "homepage": "https://ashby.systems/attest",
-      "tags": ["human-oversight", "ai-governance", "compliance", "audit"]
+      "keywords": ["human-oversight", "ai-governance", "compliance", "audit"]
     }
   ]
 }
